@@ -1,6 +1,10 @@
 # DentalTech
 
 Application Java Swing pour la gestion d'un cabinet dentaire : patients, rendez-vous, dossiers medicaux, utilisateurs, caisse et statistiques.
+<img width="900" height="600" alt="login" src="https://github.com/user-attachments/assets/52af7249-9a09-42c4-9fd2-a7fe5ca4fbf8" />
+<img width="1614" height="1006" alt="dashboard" src="https://github.com/user-attachments/assets/4c12f0b9-dd45-45d7-8e1f-2860a2651c0e" />
+<img width="1612" height="1005" alt="patients" src="https://github.com/user-attachments/assets/b680cddd-a616-481f-99b6-68b60e75d096" />
+
 
 ## Telechargement
 
